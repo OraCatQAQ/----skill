@@ -1,0 +1,4 @@
+interface:
+  display_name: "沉浸式小说创作"
+  short_description: "持续生成角色鲜活、关系递进、时空连贯且文风可控的沉浸式中文小说"
+  default_prompt: "使用 $write-immersive-fiction 根据现有设定续写沉浸式小说，并保持人物、关系与时间线一致。"

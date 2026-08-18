@@ -1,0 +1,33 @@
+{
+  "name": "immersive-fiction-skills",
+  "version": "0.1.0",
+  "description": "Installable Codex skills for immersive Chinese fiction writing, continuity auditing, and prose revision.",
+  "type": "module",
+  "bin": {
+    "immersive-fiction-skills": "bin/immersive-fiction-skills.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "README.md"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-skills.mjs",
+    "test": "node --test",
+    "check": "npm run validate && npm test",
+    "pack:dry": "npm pack --dry-run --ignore-scripts",
+    "prepack": "npm run validate"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "codex",
+    "skills",
+    "fiction",
+    "writing",
+    "chinese"
+  ],
+  "license": "UNLICENSED"
+}
+
